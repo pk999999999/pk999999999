@@ -47,7 +47,7 @@ I build AI-assisted tools, full-stack applications, and data systems. My project
 - **[HYD PS2](https://github.com/pk999999999/hyd-ps-final)** — A growth operations platform with agent workflows and human-reviewed outreach.
 - **[Tweetube](https://github.com/pk999999999/Tweetube)** — A social video and microblogging app built with Express, MongoDB, Cloudinary, and Docker.
 - **[OilShield](https://github.com/pk999999999/Strategic-Reserve-Optimisation-Agent-)** — A FastAPI backend for energy supply chain scenarios and strategic reserve analysis.
-- **[SignalCut](https://github.com/pk999999999/VIDYA-AI)** — A video triage app that uses timestamped transcript evidence to recommend what to watch, skim, or skip within a time budget.
+- **[SignalCut](https://github.com/pk999999999/VIDYA-AI)** — A video triage app that uses timestamped transcript evidence to recommend what to watch, skim, or skip within a time budget. [Live app](https://vidyaai-blond.vercel.app/)
 - **[Interactive Portfolio](https://github.com/pk999999999/Portfolio)** — A Next.js portfolio with interactive 3D scenes and project showcases. [Live site](https://pratik-kumar-suman-portfolio.vercel.app/)
 
 ## Engineering focus
