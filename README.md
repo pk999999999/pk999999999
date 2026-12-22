@@ -2,7 +2,7 @@
 
 **AI-assisted software · Full-stack development · Data engineering**
 
-[Portfolio repository](https://github.com/pk999999999/Portfolio) · [All repositories](https://github.com/pk999999999?tab=repositories)
+[Live portfolio](https://pratik-kumar-suman-portfolio.vercel.app/) · [All repositories](https://github.com/pk999999999?tab=repositories)
 
 ## About me
 
@@ -43,12 +43,12 @@ I build AI-assisted tools, full-stack applications, and data systems. My project
 ## Selected projects
 
 - **[DeGravity Studio](https://github.com/pk999999999/IDE)** — An agentic desktop IDE built with Electron, React, TypeScript, Monaco, and a Rust sidecar.
-- **[Commerce Risk & Operations Intelligence](https://github.com/pk999999999/Commerce-Risk-and-Operations-Intelligence)** — A local multi-tenant commerce analytics platform using Kafka, Spark, FastAPI, PostgreSQL, and ClickHouse.
+- **[Commerce Risk & Operations Intelligence](https://github.com/pk999999999/Commerce-Risk-and-Operations-Intelligence)** — A local multi-tenant commerce analytics platform using Kafka, Spark, FastAPI, PostgreSQL, and ClickHouse. [Live storefront](https://shoppingapp-green.vercel.app/shop)
 - **[HYD PS2](https://github.com/pk999999999/hyd-ps-final)** — A growth operations platform with agent workflows and human-reviewed outreach.
 - **[Tweetube](https://github.com/pk999999999/Tweetube)** — A social video and microblogging app built with Express, MongoDB, Cloudinary, and Docker.
 - **[OilShield](https://github.com/pk999999999/Strategic-Reserve-Optimisation-Agent-)** — A FastAPI backend for energy supply chain scenarios and strategic reserve analysis.
 - **[SignalCut](https://github.com/pk999999999/VIDYA-AI)** — A video triage app that uses timestamped transcript evidence to recommend what to watch, skim, or skip within a time budget.
-- **[Interactive Portfolio](https://github.com/pk999999999/Portfolio)** — A Next.js portfolio with interactive 3D scenes and project showcases.
+- **[Interactive Portfolio](https://github.com/pk999999999/Portfolio)** — A Next.js portfolio with interactive 3D scenes and project showcases. [Live site](https://pratik-kumar-suman-portfolio.vercel.app/)
 
 ## Engineering focus
 
